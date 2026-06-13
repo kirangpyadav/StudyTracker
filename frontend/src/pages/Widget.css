@@ -1,0 +1,66 @@
+.widget-container {
+    width: 100vw;
+    height: 100vh;
+    background: #1e293b;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 8px;
+    font-family: "Segoe UI", sans-serif;
+    -webkit-app-region: drag;
+    user-select: none;
+}
+
+.widget-drag-bar {
+    font-size: 11px;
+    color: #64748b;
+    margin-bottom: 4px;
+    width: 100%;
+    text-align: center;
+}
+
+.widget-select {
+    width: 100%;
+    padding: 4px 8px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 6px;
+    -webkit-app-region: no-drag;
+}
+
+.widget-timer {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 4px 0;
+}
+
+.widget-buttons {
+    display: flex;
+    gap: 8px;
+    -webkit-app-region: no-drag;
+}
+
+.widget-buttons button {
+    width: 36px;
+    height: 30px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    background: #334155;
+    color: white;
+}
+
+.widget-buttons button:hover {
+    background: #475569;
+}
+
+.widget-buttons button:first-child {
+    background: #22c55e;
+}
+
+.widget-buttons button:last-child {
+    background: #ef4444;
+}
